@@ -1,0 +1,2322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Happy Birthday, HEER (HEERKA) ✨ Royal Edition</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Luxury Google Fonts: Cinzel (Display), Cormorant Garamond (Editorial), Plus Jakarta Sans (UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       MIDNIGHT VELVET, ROYAL CRIMSON & LIQUID GOLD DESIGN TOKENS
+       ============================================================ */
+    :root {
+      --obsidian: #070406;
+      --velvet-deep: #13060c;
+      --crimson: #8b0a28;
+      --crimson-bright: #e11d48;
+      --gold: #f5d07b;
+      --gold-deep: #d4af37;
+      --gold-pale: #fef0c7;
+      --glass-bg: rgba(255, 255, 255, 0.045);
+      --glass-border: rgba(245, 208, 123, 0.22);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100%;
+      background-color: var(--obsidian);
+      color: #f8fafc;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    .font-cinzel { font-family: 'Cinzel', serif; }
+    .font-editorial { font-family: 'Cormorant Garamond', serif; }
+
+    /* ============================================================
+       HIDDEN YOUTUBE AUDIO-ONLY CONTAINER
+       ============================================================ */
+    #yt-audio-wrapper {
+      position: fixed;
+      left: -9999px;
+      top: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0.001;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: -10;
+    }
+
+    /* ============================================================
+       AMBIENT VELVET BACKDROP & FULL-SCREEN FX CANVAS
+       ============================================================ */
+    .velvet-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(139, 10, 40, 0.28), transparent 46%),
+        radial-gradient(circle at 82% 24%, rgba(245, 208, 123, 0.11), transparent 44%),
+        radial-gradient(circle at 50% 85%, rgba(225, 29, 72, 0.16), transparent 52%),
+        linear-gradient(180deg, #070406 0%, #12060b 50%, #070406 100%);
+    }
+
+    #ambient-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 35;
+    }
+
+    /* ============================================================
+       APPLE VISION PRO LIQUID GLASS SURFACES
+       ============================================================ */
+    .liquid-glass {
+      background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.075) 0%,
+        rgba(255, 255, 255, 0.02) 100%
+      );
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border: 1px solid var(--glass-border);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.22),
+        inset 0 -1px 0 rgba(245, 208, 123, 0.08);
+    }
+
+    .dynamic-island {
+      background: rgba(14, 7, 11, 0.78);
+      backdrop-filter: blur(26px) saturate(200%);
+      -webkit-backdrop-filter: blur(26px) saturate(200%);
+      border: 1px solid rgba(245, 208, 123, 0.28);
+      box-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    }
+
+    /* ============================================================
+       LIQUID GOLD TEXT & BUTTONS
+       ============================================================ */
+    .gold-gradient-text {
+      background: linear-gradient(
+        100deg,
+        #c59b27 0%,
+        #fef0c7 30%,
+        #f5d07b 55%,
+        #d4af37 80%,
+        #fef0c7 100%
+      );
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: goldShimmer 6s linear infinite;
+    }
+
+    @keyframes goldShimmer {
+      to { background-position: 220% center; }
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #fef0c7 0%, #f5d07b 35%, #d4af37 100%);
+      color: #16090e;
+      font-weight: 700;
+      box-shadow:
+        0 10px 30px rgba(212, 175, 55, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 38px rgba(245, 208, 123, 0.48);
+      filter: brightness(1.04);
+    }
+
+    .btn-gold:active {
+      transform: scale(0.97);
+    }
+
+    /* ============================================================
+       DYNAMIC ISLAND EQUALIZER
+       ============================================================ */
+    .eq-bar {
+      width: 2.5px;
+      height: 4px;
+      border-radius: 9999px;
+      background: var(--gold);
+      transition: height 0.2s ease;
+    }
+
+    .eq-playing .eq-bar:nth-child(1) { animation: eqBounce 0.65s ease-in-out infinite alternate; }
+    .eq-playing .eq-bar:nth-child(2) { animation: eqBounce 0.48s ease-in-out infinite alternate 0.15s; }
+    .eq-playing .eq-bar:nth-child(3) { animation: eqBounce 0.78s ease-in-out infinite alternate 0.28s; }
+
+    @keyframes eqBounce {
+      0% { height: 4px; }
+      100% { height: 15px; }
+    }
+
+    /* ============================================================
+       SECTION 1: PRESS & HOLD HEARTBEAT UNLOCK PORTAL
+       ============================================================ */
+    #unlock-portal {
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s ease, visibility 0.9s ease;
+    }
+
+    #unlock-portal.unlocked {
+      opacity: 0;
+      transform: scale(1.06);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .hold-seal-btn {
+      position: relative;
+      width: 148px;
+      height: 148px;
+      border-radius: 9999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+      touch-action: none;
+      cursor: pointer;
+      transition: transform 0.25s ease;
+    }
+
+    .hold-seal-btn.holding {
+      transform: scale(0.95);
+    }
+
+    .heartbeat-ring {
+      position: absolute;
+      inset: -12px;
+      border-radius: 9999px;
+      border: 1px solid rgba(245, 208, 123, 0.35);
+      animation: heartbeatPulse 2.4s ease-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes heartbeatPulse {
+      0% { transform: scale(0.92); opacity: 0.75; }
+      50% { transform: scale(1.14); opacity: 0.15; }
+      100% { transform: scale(1.22); opacity: 0; }
+    }
+
+    .hold-progress-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      transform: rotate(-90deg);
+      pointer-events: none;
+    }
+
+    /* ============================================================
+       SECTION 2: FLOATING POPPABLE BALLOONS
+       ============================================================ */
+    #balloon-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 18;
+      overflow: hidden;
+    }
+
+    .balloon {
+      position: absolute;
+      bottom: -130px;
+      width: 46px;
+      height: 58px;
+      border-radius: 50% 50% 48% 48% / 55% 55% 45% 45%;
+      pointer-events: auto;
+      cursor: pointer;
+      animation: floatUp linear forwards;
+      box-shadow:
+        inset -6px -8px 14px rgba(0, 0, 0, 0.3),
+        inset 5px 6px 12px rgba(255, 255, 255, 0.35);
+      opacity: 0;
+    }
+
+    .balloon::after {
+      content: '';
+      position: absolute;
+      bottom: -36px;
+      left: 50%;
+      width: 1px;
+      height: 36px;
+      background: rgba(245, 208, 123, 0.35);
+      transform: translateX(-50%);
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) translateX(0) rotate(-2deg); opacity: 0; }
+      12% { opacity: 0.82; }
+      50% { transform: translateY(-55vh) translateX(14px) rotate(2deg); }
+      100% { transform: translateY(-118vh) translateX(-12px) rotate(-2deg); opacity: 0; }
+    }
+
+    /* ============================================================
+       SECTION 3: SCRATCH-TO-REVEAL HOLOGRAPHIC 3D PORTRAIT
+       ============================================================ */
+    .holo-stage {
+      perspective: 1200px;
+    }
+
+    .holo-card {
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.16s ease-out, box-shadow 0.35s ease;
+    }
+
+    .holo-glare {
+      position: absolute;
+      inset: 0;
+      border-radius: 1.25rem;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      mix-blend-mode: screen;
+      background: radial-gradient(
+        circle at var(--mx, 50%) var(--my, 50%),
+        rgba(255, 245, 210, 0.42) 0%,
+        rgba(225, 29, 72, 0.18) 28%,
+        rgba(125, 211, 252, 0.12) 48%,
+        transparent 70%
+      );
+      z-index: 12;
+    }
+
+    .holo-card.revealed:hover .holo-glare,
+    .holo-card.revealed.tilting .holo-glare {
+      opacity: 1;
+    }
+
+    /* Smart crop to completely hide bottom-right screenshot mute icon */
+    .heer-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 15%;
+      transform: scale(1.16);
+      transition: filter 0.45s ease, transform 0.5s ease;
+    }
+
+    /* 3 Mood Filters */
+    .mood-royal { filter: contrast(1.04) saturate(1.08) sepia(0.08); }
+    .mood-crimson { filter: contrast(1.08) saturate(1.22) brightness(0.98); }
+    .mood-dreamy { filter: brightness(1.07) contrast(0.96) saturate(1.05); }
+
+    .frame-royal {
+      box-shadow: 0 0 45px rgba(245, 208, 123, 0.28), 0 24px 60px rgba(0, 0, 0, 0.65);
+      border-color: rgba(245, 208, 123, 0.48) !important;
+    }
+
+    .frame-crimson {
+      box-shadow: 0 0 50px rgba(225, 29, 72, 0.38), 0 24px 60px rgba(0, 0, 0, 0.65);
+      border-color: rgba(225, 29, 72, 0.55) !important;
+    }
+
+    .frame-dreamy {
+      box-shadow: 0 0 52px rgba(254, 240, 199, 0.34), 0 24px 60px rgba(0, 0, 0, 0.65);
+      border-color: rgba(254, 240, 199, 0.55) !important;
+    }
+
+    #scratch-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 20;
+      cursor: crosshair;
+      touch-action: none;
+      transition: opacity 0.7s ease;
+    }
+
+    #scratch-canvas.dissolved {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* ============================================================
+       SECTION 4: INTERACTIVE 3D CAKE & WIND-REACTIVE CANDLES
+       ============================================================ */
+    .candle-flame {
+      width: 13px;
+      height: 24px;
+      background: radial-gradient(circle at 50% 78%, #ffffff 0%, #fef0c7 35%, #f59e0b 75%, rgba(225, 29, 72, 0.15) 100%);
+      border-radius: 50% 50% 45% 45% / 65% 65% 35% 35%;
+      box-shadow: 0 0 18px #f5d07b, 0 0 32px rgba(245, 158, 11, 0.65);
+      transform-origin: bottom center;
+      transform: skewX(var(--wind-skew, 0deg)) scaleY(var(--wind-scale, 1));
+      animation: flameDance 0.18s ease-in-out infinite alternate;
+      transition: opacity 0.35s ease, transform 0.12s linear;
+    }
+
+    @keyframes flameDance {
+      0% { filter: brightness(0.95); }
+      100% { filter: brightness(1.12); }
+    }
+
+    .candle-out .candle-flame {
+      opacity: 0;
+      transform: scale(0.05) translateY(8px) !important;
+      pointer-events: none;
+    }
+
+    .candle-smoke {
+      position: absolute;
+      top: -26px;
+      left: 50%;
+      width: 10px;
+      height: 10px;
+      border-radius: 9999px;
+      background: rgba(241, 245, 249, 0.55);
+      filter: blur(4px);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateX(-50%);
+    }
+
+    .candle-out .candle-smoke {
+      animation: curlSmoke 1.7s ease-out forwards;
+    }
+
+    @keyframes curlSmoke {
+      0% { opacity: 0.75; transform: translate(-50%, 6px) scale(0.7); }
+      50% { opacity: 0.4; transform: translate(-20%, -22px) scale(1.6); }
+      100% { opacity: 0; transform: translate(-65%, -48px) scale(2.4); }
+    }
+
+    /* ============================================================
+       SECTION 5: SKY LANTERN WISH RITUAL
+       ============================================================ */
+    .lantern-bob {
+      animation: lanternBob 3.6s ease-in-out infinite;
+    }
+
+    @keyframes lanternBob {
+      0%, 100% { transform: translateY(0) rotate(-1.5deg); }
+      50% { transform: translateY(-10px) rotate(1.5deg); }
+    }
+
+    .released-lantern {
+      position: absolute;
+      bottom: 8%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      pointer-events: auto;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      animation: riseToStars 6.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes riseToStars {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(var(--target-y, -210px)) translateX(var(--target-x, 0px)) scale(0.42); opacity: 0.92; }
+    }
+
+    .lantern-tooltip {
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      pointer-events: none;
+    }
+
+    .released-lantern:hover .lantern-tooltip,
+    .released-lantern:focus .lantern-tooltip {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ============================================================
+       SECTION 6: WAX-SEALED ROYAL ENVELOPE & 3D FLIP CARDS
+       ============================================================ */
+    .envelope-shell {
+      position: relative;
+      background: linear-gradient(155deg, #4c0519 0%, #2a0410 60%, #1c020a 100%);
+      border: 1px solid rgba(245, 208, 123, 0.35);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(254, 240, 199, 0.2);
+    }
+
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform 0.75s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .envelope-open .envelope-flap {
+      transform: rotateX(180deg);
+      opacity: 0.25;
+    }
+
+    .wax-seal-wrap {
+      transition: transform 0.4s ease, opacity 0.45s ease;
+    }
+
+    .envelope-open .wax-seal-wrap {
+      transform: scale(1.25);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .wax-piece {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border-radius: 4px;
+      background: radial-gradient(circle, #fef0c7, #d4af37);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .envelope-open .wax-piece {
+      animation: crackFly 0.7s ease-out forwards;
+    }
+
+    @keyframes crackFly {
+      0% { opacity: 1; transform: translate(0, 0) rotate(0deg); }
+      100% { opacity: 0; transform: translate(var(--tx), var(--ty)) rotate(140deg); }
+    }
+
+    .letter-paper {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transform: translateY(18px);
+      transition: max-height 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.65s ease 0.2s, transform 0.65s ease 0.2s, margin-top 0.5s ease;
+    }
+
+    .envelope-open .letter-paper {
+      max-height: 750px;
+      opacity: 1;
+      transform: translateY(0);
+      margin-top: 1.5rem;
+    }
+
+    /* 3D Flip Cards */
+    .flip-card {
+      perspective: 1100px;
+      height: 195px;
+      cursor: pointer;
+    }
+
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.68s cubic-bezier(0.25, 0.8, 0.25, 1);
+      transform-style: preserve-3d;
+    }
+
+    .flip-card.flipped .flip-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 1.4rem;
+    }
+
+    .flip-back {
+      transform: rotateY(180deg);
+    }
+
+    /* ============================================================
+       TOAST NOTIFICATION (NO ALERT/CONFIRM)
+       ============================================================ */
+    #toast-msg {
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+  </style>
+</head>
+<body class="selection:bg-rose-600/40 selection:text-amber-100">
+
+  <!-- Hidden YouTube Audio Player (Audio Only, Looped) -->
+  <div id="yt-audio-wrapper" aria-hidden="true">
+    <div id="yt-player"></div>
+  </div>
+
+  <!-- Midnight Velvet Backdrop -->
+  <div class="velvet-bg" aria-hidden="true"></div>
+
+  <!-- Full-Screen Stardust, Shooting Stars & Fireworks Canvas -->
+  <canvas id="ambient-canvas"></canvas>
+
+  <!-- Floating Poppable Balloons Layer -->
+  <div id="balloon-layer" aria-hidden="true"></div>
+
+  <!-- Subtle Floating Toast Notification -->
+  <div
+    id="toast-msg"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 dynamic-island px-5 py-2.5 rounded-full text-xs sm:text-sm text-amber-100 opacity-0 translate-y-4 pointer-events-none whitespace-nowrap"
+  ></div>
+
+  <!-- ============================================================
+       FLOATING APPLE "DYNAMIC ISLAND" AUDIO & FX PILL
+       ============================================================ -->
+  <header
+    id="dynamic-island"
+    class="fixed top-4 left-1/2 -translate-x-1/2 sm:left-auto sm:translate-x-0 sm:right-5 z-50 opacity-0 pointer-events-none transition-all duration-700"
+  >
+    <div class="dynamic-island rounded-full px-2.5 py-1.5 flex items-center gap-1.5 text-xs text-amber-100">
+      <!-- Music Play / Pause -->
+      <button
+        id="music-toggle-btn"
+        type="button"
+        class="flex items-center gap-2 px-2.5 py-1.5 rounded-full hover:bg-white/10 transition active:scale-95 cursor-pointer"
+        aria-label="Toggle Background Music"
+      >
+        <span id="eq-bars" class="flex items-end gap-0.5 h-3.5">
+          <span class="eq-bar"></span>
+          <span class="eq-bar"></span>
+          <span class="eq-bar"></span>
+        </span>
+        <span id="music-icon" class="text-amber-300 font-semibold">⏸</span>
+      </button>
+
+      <span class="w-px h-4 bg-amber-200/20"></span>
+
+      <!-- SFX Toggle -->
+      <button
+        id="sfx-toggle-btn"
+        type="button"
+        class="flex items-center gap-1 px-2.5 py-1.5 rounded-full hover:bg-white/10 transition active:scale-95 cursor-pointer"
+        aria-label="Toggle Sound Effects"
+        title="Toggle Sound Effects"
+      >
+        <span id="sfx-icon" class="text-sm leading-none">🔊</span>
+        <span class="hidden sm:inline text-[11px] font-medium">SFX</span>
+      </button>
+
+      <span class="w-px h-4 bg-amber-200/20"></span>
+
+      <!-- Quick Launch Fireworks -->
+      <button
+        id="island-fw-btn"
+        type="button"
+        class="flex items-center gap-1 px-2.5 py-1.5 rounded-full hover:bg-rose-500/20 transition active:scale-95 cursor-pointer text-amber-200"
+        aria-label="Launch Fireworks"
+        title="Launch Fireworks"
+      >
+        <span>🎆</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       SECTION 1: CINEMATIC "PRESS & HOLD" HEARTBEAT UNLOCK PORTAL
+       ============================================================ -->
+  <section
+    id="unlock-portal"
+    class="fixed inset-0 z-50 flex flex-col items-center justify-center p-6 bg-[#070406]/95 backdrop-blur-2xl text-center"
+  >
+    <p class="text-[11px] uppercase tracking-[0.34em] text-amber-200/75 mb-3 font-medium">
+      A Private Universe Made For
+    </p>
+
+    <h1 id="portal-name" class="font-cinzel text-3xl sm:text-5xl font-bold gold-gradient-text tracking-wider mb-2">
+      HEER (HEERKA)
+    </h1>
+
+    <p class="font-editorial italic text-lg sm:text-xl text-rose-200/80 mb-10">
+      Turn up your volume for the full experience ✨
+    </p>
+
+    <!-- Glowing Liquid Gold Press & Hold Seal -->
+    <div
+      id="hold-seal"
+      class="hold-seal-btn liquid-glass mb-7"
+      role="button"
+      tabindex="0"
+      aria-label="Press and hold to unlock birthday universe"
+    >
+      <div class="heartbeat-ring"></div>
+      <svg class="hold-progress-svg" viewBox="0 0 148 148">
+        <circle cx="74" cy="74" r="68" fill="none" stroke="rgba(245, 208, 123, 0.16)" stroke-width="3" />
+        <circle
+          id="hold-ring-circle"
+          cx="74"
+          cy="74"
+          r="68"
+          fill="none"
+          stroke="url(#sealGoldGrad)"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-dasharray="427.25"
+          stroke-dashoffset="427.25"
+        />
+        <defs>
+          <linearGradient id="sealGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fef0c7" />
+            <stop offset="50%" stop-color="#f5d07b" />
+            <stop offset="100%" stop-color="#e11d48" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div class="flex flex-col items-center justify-center pointer-events-none">
+        <span class="font-cinzel text-3xl font-bold gold-gradient-text mb-1">H</span>
+        <span id="hold-status" class="text-[10px] uppercase tracking-[0.22em] text-amber-100/90">
+          Press &amp; Hold
+        </span>
+      </div>
+    </div>
+
+    <!-- Quick Tap Fallback -->
+    <button
+      id="quick-enter-btn"
+      type="button"
+      class="text-xs text-slate-400 hover:text-amber-200 underline underline-offset-4 transition cursor-pointer"
+    >
+      or tap here to enter instantly ✨
+    </button>
+  </section>
+
+  <!-- ============================================================
+       MAIN EXPERIENCE CONTAINER
+       ============================================================ -->
+  <main id="main-experience" class="relative z-20 max-w-5xl mx-auto px-4 sm:px-8 pt-20 pb-24 space-y-24 sm:space-y-32 opacity-0 transition-opacity duration-1000">
+
+    <!-- ==========================================================
+         SECTION 2: INTERACTIVE "HEERKA" MUSICAL STAR CONSTELLATION HERO
+         ========================================================== -->
+    <section class="text-center pt-4">
+      <div class="inline-flex items-center gap-2 dynamic-island rounded-full px-4 py-1.5 text-[11px] uppercase tracking-[0.24em] text-amber-200 mb-6">
+        <span>✨</span>
+        <span>HEERKA'S ROYAL EDITION</span>
+        <span>✨</span>
+      </div>
+
+      <p class="font-editorial italic text-2xl sm:text-3xl text-rose-200/90 mb-1">
+        Happy Birthday,
+      </p>
+
+      <h1 id="hero-name" class="font-cinzel text-4xl sm:text-6xl lg:text-7xl font-bold gold-gradient-text tracking-wide leading-tight mb-4">
+        HEER (HEERKA)
+      </h1>
+
+      <p class="text-sm sm:text-base text-slate-300/85 max-w-xl mx-auto leading-relaxed mb-8">
+        Glide your finger or cursor across the night sky below—every star in your name plays a golden note.
+      </p>
+
+      <!-- Interactive Musical Star Map Canvas -->
+      <div class="liquid-glass rounded-3xl p-2 sm:p-3 relative overflow-hidden max-w-3xl mx-auto">
+        <div class="relative w-full h-56 sm:h-72 rounded-2xl overflow-hidden bg-[#060306]/80 border border-amber-200/15">
+          <canvas id="constellation-canvas" class="w-full h-full block cursor-crosshair touch-none"></canvas>
+          <div class="absolute bottom-3 left-1/2 -translate-x-1/2 pointer-events-none text-[11px] text-amber-200/60 tracking-widest uppercase">
+            ✨ Touch &amp; Glide Over The Stars ✨
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECTION 3: GOLD-FOIL "SCRATCH-TO-REVEAL" HOLOGRAPHIC 3D PORTRAIT
+         ========================================================== -->
+    <section class="max-w-3xl mx-auto">
+      <div class="text-center mb-8">
+        <p class="text-[11px] uppercase tracking-[0.28em] text-amber-200/80 mb-2">Royal Portrait</p>
+        <h2 class="font-cinzel text-2xl sm:text-4xl font-semibold text-white">
+          Reveal The Birthday Queen
+        </h2>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <div class="holo-stage w-full max-w-[310px] sm:max-w-[340px]">
+          <div id="holo-card" class="holo-card liquid-glass frame-royal rounded-3xl p-3.5 pb-5">
+            <!-- Holographic Iridescent Glare -->
+            <div class="holo-glare"></div>
+
+            <!-- Portrait Viewport -->
+            <div class="relative w-full aspect-[4/5] rounded-2xl overflow-hidden bg-[#16080f] border border-amber-200/20">
+              <!-- Smart-Cropped Photo -->
+              <img
+                id="heer-photo-img"
+                src="./heer.jpg"
+                alt="HEER (HEERKA)"
+                class="heer-photo mood-royal"
+              />
+
+              <!-- Regal Fallback if heer.jpg isn't in folder yet -->
+              <div
+                id="photo-fallback"
+                class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-[#2b0816] via-[#17050c] to-[#0b0306]"
+              >
+                <div class="w-16 h-16 rounded-full border border-amber-200/40 flex items-center justify-center mb-3 bg-amber-300/10">
+                  <span class="font-cinzel text-2xl gold-gradient-text font-bold">H</span>
+                </div>
+                <p class="font-cinzel text-lg text-amber-200 mb-1">HEER (HEERKA)</p>
+                <p class="text-[11px] text-slate-300/75 leading-relaxed mb-4">
+                  Upload <code class="text-amber-300">heer.jpg</code> next to <code class="text-amber-300">index.html</code> on GitHub, or preview right now:
+                </p>
+                <label
+                  for="photo-upload-input"
+                  class="btn-gold px-4 py-2 rounded-full text-xs cursor-pointer"
+                  onclick="event.stopPropagation()"
+                >
+                  Upload / Preview Photo ✨
+                </label>
+                <input id="photo-upload-input" type="file" accept="image/*" class="hidden" />
+              </div>
+
+              <!-- Gold-Foil Scratch Canvas Overlay -->
+              <canvas id="scratch-canvas"></canvas>
+            </div>
+
+            <!-- Rotating Sweet Caption -->
+            <div class="pt-4 text-center px-2">
+              <p id="photo-caption" class="font-editorial italic text-lg sm:text-xl text-amber-100 transition-opacity duration-300">
+                Rub the gold foil gently to reveal ✨
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Instant Reveal + Mood Filter Controls -->
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5">
+          <button
+            id="instant-reveal-btn"
+            type="button"
+            class="dynamic-island px-4 py-2 rounded-full text-xs text-amber-200 hover:border-amber-300/60 transition cursor-pointer"
+          >
+            Instant Reveal ✨
+          </button>
+
+          <div id="mood-filters" class="hidden flex flex-wrap items-center justify-center gap-2">
+            <button type="button" data-mood="royal" class="mood-btn dynamic-island px-3.5 py-1.5 rounded-full text-xs text-amber-200 border-amber-300/60 cursor-pointer">
+              Royal Gold
+            </button>
+            <button type="button" data-mood="crimson" class="mood-btn dynamic-island px-3.5 py-1.5 rounded-full text-xs text-rose-200 cursor-pointer">
+              Crimson Glow
+            </button>
+            <button type="button" data-mood="dreamy" class="mood-btn dynamic-island px-3.5 py-1.5 rounded-full text-xs text-amber-50 cursor-pointer">
+              Dreamy Halo
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECTION 4: REAL MICROPHONE "BLOW OUT THE CANDLES" 3D CAKE
+         ========================================================== -->
+    <section class="liquid-glass rounded-3xl p-7 sm:p-12 text-center relative overflow-hidden">
+      <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-amber-300/50 to-transparent"></div>
+
+      <p class="text-[11px] uppercase tracking-[0.28em] text-amber-200/80 mb-2">Interactive Ritual</p>
+      <h2 class="font-cinzel text-2xl sm:text-4xl font-semibold text-white mb-2">
+        Blow Out The Candles
+      </h2>
+      <p id="cake-status" class="text-xs sm:text-sm text-slate-300/80 mb-8 max-w-md mx-auto">
+        Enable your microphone and blow air into your device—or tap/swipe the flames!
+      </p>
+
+      <!-- Layered Dark-Velvet & Gold-Drip Cake -->
+      <div id="cake-stage" class="relative mx-auto w-64 sm:w-72 pt-12 pb-3 select-none">
+        <!-- 5 Wind-Reactive Candles -->
+        <div class="flex justify-center items-end gap-5 sm:gap-6 relative z-20 -mb-1.5">
+          <button type="button" class="candle relative flex flex-col items-center cursor-pointer p-1 focus:outline-none" aria-label="Candle 1">
+            <span class="candle-smoke"></span>
+            <span class="candle-flame mb-1"></span>
+            <span class="w-2.5 h-11 rounded-t-md bg-gradient-to-b from-amber-100 to-amber-500 shadow"></span>
+          </button>
+          <button type="button" class="candle relative flex flex-col items-center cursor-pointer p-1 focus:outline-none" aria-label="Candle 2">
+            <span class="candle-smoke"></span>
+            <span class="candle-flame mb-1"></span>
+            <span class="w-2.5 h-12 rounded-t-md bg-gradient-to-b from-rose-200 to-rose-600 shadow"></span>
+          </button>
+          <button type="button" class="candle relative flex flex-col items-center cursor-pointer p-1 focus:outline-none" aria-label="Candle 3">
+            <span class="candle-smoke"></span>
+            <span class="candle-flame mb-1"></span>
+            <span class="w-3 h-14 rounded-t-md bg-gradient-to-b from-amber-100 to-amber-500 shadow"></span>
+          </button>
+          <button type="button" class="candle relative flex flex-col items-center cursor-pointer p-1 focus:outline-none" aria-label="Candle 4">
+            <span class="candle-smoke"></span>
+            <span class="candle-flame mb-1"></span>
+            <span class="w-2.5 h-12 rounded-t-md bg-gradient-to-b from-rose-200 to-rose-600 shadow"></span>
+          </button>
+          <button type="button" class="candle relative flex flex-col items-center cursor-pointer p-1 focus:outline-none" aria-label="Candle 5">
+            <span class="candle-smoke"></span>
+            <span class="candle-flame mb-1"></span>
+            <span class="w-2.5 h-11 rounded-t-md bg-gradient-to-b from-amber-100 to-amber-500 shadow"></span>
+          </button>
+        </div>
+
+        <!-- Top Tier with Liquid Gold Drip -->
+        <div class="relative mx-auto w-48 sm:w-52 h-14 rounded-t-2xl bg-gradient-to-r from-[#4c0519] via-[#881337] to-[#4c0519] border-t-4 border-amber-200 overflow-hidden shadow-xl">
+          <div class="flex justify-around">
+            <span class="w-5 h-4 bg-gradient-to-b from-amber-200 to-amber-500 rounded-b-full"></span>
+            <span class="w-6 h-6 bg-gradient-to-b from-amber-200 to-amber-500 rounded-b-full"></span>
+            <span class="w-5 h-3.5 bg-gradient-to-b from-amber-200 to-amber-500 rounded-b-full"></span>
+            <span class="w-6 h-5 bg-gradient-to-b from-amber-200 to-amber-500 rounded-b-full"></span>
+            <span class="w-5 h-4 bg-gradient-to-b from-amber-200 to-amber-500 rounded-b-full"></span>
+          </div>
+        </div>
+
+        <!-- Bottom Tier -->
+        <div class="relative mx-auto w-60 sm:w-64 h-16 rounded-t-xl rounded-b-lg bg-gradient-to-r from-[#24030d] via-[#4c0519] to-[#24030d] border-t border-amber-200/70 shadow-2xl flex items-center justify-center">
+          <span class="font-cinzel text-xs tracking-[0.34em] text-amber-200/95 font-semibold">HEERKA</span>
+        </div>
+
+        <!-- Gold Cake Platter -->
+        <div class="mx-auto w-64 sm:w-72 h-2.5 rounded-full bg-gradient-to-r from-amber-800 via-amber-200 to-amber-800"></div>
+      </div>
+
+      <!-- Wish Banner (Shown when all 5 candles are out) -->
+      <div id="wish-banner" class="hidden mt-7 max-w-md mx-auto p-5 rounded-2xl bg-amber-300/10 border border-amber-200/35">
+        <p class="font-cinzel text-xl sm:text-2xl gold-gradient-text font-bold">
+          ✨ Make a Wish, Heerka! ✨
+        </p>
+        <p class="text-xs sm:text-sm text-amber-100/85 mt-1">
+          The universe is listening—may every dream unfold beautifully.
+        </p>
+      </div>
+
+      <!-- Cake Action Buttons -->
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <button id="mic-blow-btn" type="button" class="btn-gold px-5 py-3 rounded-2xl text-xs sm:text-sm cursor-pointer">
+          🎤 Enable Mic &amp; Blow Candles
+        </button>
+        <button id="blow-all-btn" type="button" class="dynamic-island px-5 py-3 rounded-2xl text-xs sm:text-sm text-amber-100 hover:border-amber-200/50 transition cursor-pointer">
+          Blow All Candles 💨
+        </button>
+        <button id="relight-btn" type="button" class="hidden dynamic-island px-5 py-3 rounded-2xl text-xs sm:text-sm text-amber-200 hover:border-amber-200/60 transition cursor-pointer">
+          Relight Candles 🕯️
+        </button>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECTION 5: INTERACTIVE "RELEASE A SKY LANTERN" WISH RITUAL
+         ========================================================== -->
+    <section class="liquid-glass rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+      <div class="text-center mb-6">
+        <p class="text-[11px] uppercase tracking-[0.28em] text-amber-200/80 mb-2">Wish Ritual</p>
+        <h2 class="font-cinzel text-2xl sm:text-4xl font-semibold text-white">
+          Release a Sky Lantern
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-300/80 mt-1">
+          Seal your secret wish for the year ahead and send it into the stars.
+        </p>
+      </div>
+
+      <!-- Starry Sky Lantern Stage -->
+      <div id="lantern-sky" class="relative w-full h-64 sm:h-72 rounded-2xl overflow-hidden bg-gradient-to-b from-[#040205] via-[#12060d] to-[#1f0812] border border-amber-200/15 mb-6 flex items-end justify-center pb-5">
+        <!-- Active Ready-to-Release Lantern -->
+        <div id="active-lantern" class="lantern-bob flex flex-col items-center">
+          <svg class="w-16 h-20 drop-shadow-[0_0_24px_rgba(245,208,123,0.65)]" viewBox="0 0 64 80" fill="none">
+            <defs>
+              <radialGradient id="lanternGlow" cx="50%" cy="62%" r="55%">
+                <stop offset="0%" stop-color="#fffbeb" />
+                <stop offset="45%" stop-color="#f5d07b" />
+                <stop offset="100%" stop-color="#b91c1c" />
+              </radialGradient>
+            </defs>
+            <path d="M16 14C16 7 48 7 48 14L54 54C54 62 44 68 32 68C20 68 10 62 10 54L16 14Z" fill="url(#lanternGlow)" stroke="#fef0c7" stroke-width="1.5" />
+            <ellipse cx="32" cy="68" rx="12" ry="3" fill="#450a0a" stroke="#f5d07b" stroke-width="1" />
+            <circle cx="32" cy="63" r="4" fill="#ffffff" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Wish Input & Release Button -->
+      <div class="max-w-lg mx-auto flex flex-col sm:flex-row gap-3">
+        <input
+          id="lantern-wish-input"
+          type="text"
+          maxlength="90"
+          placeholder="Type your birthday wish for the year ahead..."
+          class="flex-1 bg-black/40 border border-amber-200/25 rounded-2xl px-4 py-3 text-sm text-amber-50 placeholder-slate-400 focus:outline-none focus:border-amber-300/70"
+        />
+        <button id="release-lantern-btn" type="button" class="btn-gold px-5 py-3 rounded-2xl text-xs sm:text-sm whitespace-nowrap cursor-pointer">
+          Light &amp; Release 🏮
+        </button>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECTION 6: WAX-SEALED ROYAL LETTER + 4 FLIP WISH CARDS
+         ========================================================== -->
+    <section class="space-y-12">
+      <!-- Royal Crimson Envelope -->
+      <div class="max-w-2xl mx-auto">
+        <div
+          id="royal-envelope"
+          class="envelope-shell rounded-3xl p-7 sm:p-10 text-center cursor-pointer relative overflow-hidden"
+          role="button"
+          tabindex="0"
+          aria-expanded="false"
+        >
+          <!-- Decorative 3D Envelope Flap -->
+          <div class="envelope-flap absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-rose-950/80 to-transparent border-b border-amber-200/20 pointer-events-none"></div>
+
+          <div class="relative z-10 flex flex-col items-center">
+            <!-- Embossed Golden Wax Seal -->
+            <div class="wax-seal-wrap relative w-16 h-16 rounded-full bg-gradient-to-br from-amber-200 via-amber-400 to-amber-700 shadow-[0_8px_24px_rgba(212,175,55,0.5)] flex items-center justify-center mb-4 border-2 border-amber-100/70">
+              <span class="font-cinzel text-2xl font-bold text-[#2a0410]">H</span>
+              <!-- Animated Wax Crack Pieces -->
+              <span class="wax-piece" style="--tx:-36px; --ty:-24px;"></span>
+              <span class="wax-piece" style="--tx:38px; --ty:-18px;"></span>
+              <span class="wax-piece" style="--tx:-26px; --ty:32px;"></span>
+              <span class="wax-piece" style="--tx:30px; --ty:28px;"></span>
+            </div>
+
+            <p class="text-[11px] uppercase tracking-[0.28em] text-amber-200/80 mb-1">Royal Keepsake</p>
+            <h2 id="envelope-heading" class="font-cinzel text-2xl sm:text-3xl font-semibold text-white">
+              Tap Wax Seal To Open Letter
+            </h2>
+            <p id="envelope-sub" class="text-xs text-rose-200/70 mt-1">
+              Addressed to Dearest Heer (Heerka)
+            </p>
+          </div>
+
+          <!-- Frosted Ivory-Gold Letter Paper -->
+          <div class="letter-paper relative z-10">
+            <div id="letter-body" class="rounded-2xl bg-[#fffbf0]/95 text-[#231218] p-6 sm:p-8 text-left space-y-4 shadow-2xl border border-amber-300/60">
+              <!-- Populated from EASY CUSTOMIZATION SECTION -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Interactive 3D Flip "Reasons You're Special" Cards -->
+      <div>
+        <div class="text-center mb-8">
+          <p class="text-[11px] uppercase tracking-[0.28em] text-amber-200/80 mb-2">Tap Each Card</p>
+          <h2 class="font-cinzel text-2xl sm:text-3xl font-semibold text-white">
+            Reasons You're Truly Special
+          </h2>
+        </div>
+
+        <div id="flip-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+          <!-- Populated from EASY CUSTOMIZATION SECTION -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECTION 7: GRAND FINALE FIREWORKS + DOWNLOAD KEEPSAKE CARD
+         ========================================================== -->
+    <section class="liquid-glass rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden">
+      <p class="text-[11px] uppercase tracking-[0.28em] text-amber-200/80 mb-2">Grand Finale</p>
+      <h2 class="font-cinzel text-2xl sm:text-4xl font-semibold gold-gradient-text mb-3">
+        Celebrate &amp; Keep This Memory
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-300/80 max-w-lg mx-auto mb-8 leading-relaxed">
+        Launch a golden fireworks symphony across the sky, or download a custom high-resolution Birthday Keepsake Poster made just for you.
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-4">
+        <button id="finale-fw-btn" type="button" class="btn-gold px-7 py-3.5 rounded-2xl text-sm cursor-pointer">
+          Tap For Fireworks Symphony 🎆
+        </button>
+        <button id="download-keepsake-btn" type="button" class="dynamic-island px-7 py-3.5 rounded-2xl text-sm text-amber-100 hover:border-amber-300/60 transition cursor-pointer">
+          Download Keepsake Card 📸
+        </button>
+      </div>
+    </section>
+
+    <footer class="text-center pt-4 pb-8 text-xs text-slate-500">
+      Crafted with ✨ exclusively for <span class="text-amber-200/85 font-medium">HEER (HEERKA)</span>
+    </footer>
+  </main>
+
+  <!-- ============================================================
+       MAIN SCRIPT
+       ============================================================ -->
+  <script>
+    // ============================================================
+    // ====== EASY CUSTOMIZATION SECTION (EDIT ANYTHING HERE) =====
+    // ============================================================
+    const CUSTOMIZE = {
+      name: 'HEER',
+      nickname: 'HEERKA',
+      fullDisplayName: 'HEER (HEERKA)',
+      youtubeVideoId: 'BNn7SnZ_ITE',
+      photoFilename: './heer.jpg',
+      photoCaptions: [
+        'Radiant, effortless & one of a kind ✨',
+        'Keep that brightest smile forever 🎂',
+        'Here’s to your most magical year, Heerka 💛',
+        'Royal grace in every single moment 👑'
+      ],
+      letterGreeting: 'Dearest Heer (Heerka),',
+      letterParagraphs: [
+        'Happy Birthday! Today isn’t just another date on the calendar—it’s a celebration of the warmth, grace, and quiet magic you bring into every space you walk into.',
+        'May this new year of your life be filled with peaceful mornings, bold dreams turning real, genuine laughter, and memories you’ll want to frame forever.',
+        'Never forget how deeply appreciated you are. Keep shining in your own unforgettable way.'
+      ],
+      letterSignoff: '— Wishing you the happiest year ahead ✨',
+      flipCards: [
+        { icon: '✨', title: 'Effortless Glow', text: 'Your presence alone makes ordinary moments feel warm, calm, and memorable.' },
+        { icon: '🌹', title: 'Pure Grace', text: 'You carry kindness and quiet strength with a natural elegance that’s rare to find.' },
+        { icon: '🌟', title: 'Big Dreams', text: 'May every goal you whisper to the stars turn into a milestone you’re proud of.' },
+        { icon: '👑', title: 'Unforgettable Year', text: 'Here’s to 365 days of good health, endless smiles, and beautiful surprises, Heerka.' }
+      ]
+    };
+
+    // Apply customized names & content
+    document.getElementById('portal-name').textContent = CUSTOMIZE.fullDisplayName;
+    document.getElementById('hero-name').textContent = CUSTOMIZE.fullDisplayName;
+    document.getElementById('heer-photo-img').src = CUSTOMIZE.photoFilename;
+
+    // Render Letter
+    const letterBody = document.getElementById('letter-body');
+    letterBody.innerHTML = `
+      <p class="font-editorial italic text-2xl font-semibold text-[#8b0a28]">${CUSTOMIZE.letterGreeting}</p>
+      ${CUSTOMIZE.letterParagraphs.map(p => `<p class="font-editorial text-lg sm:text-xl leading-relaxed text-[#2b141b]">${p}</p>`).join('')}
+      <p class="font-editorial italic text-lg sm:text-xl text-[#8b0a28] text-right pt-2 font-semibold">${CUSTOMIZE.letterSignoff}</p>
+    `;
+
+    // Render 4 Flip Cards
+    const flipGrid = document.getElementById('flip-cards-grid');
+    flipGrid.innerHTML = CUSTOMIZE.flipCards.map(card => `
+      <div class="flip-card" role="button" tabindex="0">
+        <div class="flip-inner">
+          <div class="flip-face liquid-glass p-6 flex flex-col items-center justify-center text-center">
+            <span class="text-3xl mb-2.5">${card.icon}</span>
+            <h3 class="font-cinzel text-lg sm:text-xl text-amber-200 font-semibold">${card.title}</h3>
+            <p class="text-[11px] text-slate-400 mt-1.5 uppercase tracking-widest">Tap to flip</p>
+          </div>
+          <div class="flip-face flip-back liquid-glass p-6 flex items-center justify-center text-center bg-gradient-to-br from-rose-950/50 to-amber-950/30 border-amber-200/40">
+            <p class="font-editorial text-lg sm:text-xl text-amber-50 leading-relaxed">${card.text}</p>
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    // Toast Helper
+    let toastTimeout = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast-msg');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-4');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-4');
+      }, 3200);
+    }
+
+    // ============================================================
+    // 1. 100% SYNTHESIZED WEB AUDIO API SOUND EFFECTS ENGINE
+    // ============================================================
+    const SoundFX = (() => {
+      let ctx = null;
+      let enabled = true;
+      let swellNode = null;
+      let swellGain = null;
+
+      function ac() {
+        if (!ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) ctx = new AudioCtx();
+        }
+        if (ctx && ctx.state === 'suspended') ctx.resume().catch(() => {});
+        return ctx;
+      }
+
+      function noiseBuf(audioCtx, dur) {
+        const len = Math.floor(audioCtx.sampleRate * dur);
+        const buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+        const data = buf.getChannelData(0);
+        for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+        return buf;
+      }
+
+      const PENTATONIC = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5, 1174.66, 1318.51];
+
+      return {
+        unlock() { ac(); },
+        setEnabled(v) { enabled = v; },
+        isEnabled() { return enabled; },
+
+        // Rising ethereal harmonic hum during Press & Hold
+        startHoldSwell() {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          this.stopHoldSwell();
+          const now = c.currentTime;
+          swellNode = c.createOscillator();
+          swellGain = c.createGain();
+          swellNode.type = 'sine';
+          swellNode.frequency.setValueAtTime(160, now);
+          swellNode.frequency.exponentialRampToValueAtTime(440, now + 1.4);
+          swellGain.gain.setValueAtTime(0.001, now);
+          swellGain.gain.linearRampToValueAtTime(0.09, now + 1.2);
+          swellNode.connect(swellGain);
+          swellGain.connect(c.destination);
+          swellNode.start(now);
+        },
+
+        stopHoldSwell() {
+          if (swellNode && swellGain && ctx) {
+            try {
+              swellGain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.15);
+              swellNode.stop(ctx.currentTime + 0.18);
+            } catch (e) {}
+          }
+          swellNode = null;
+          swellGain = null;
+        },
+
+        // Deep velvet sub-bass drop + golden wind-chime arpeggio
+        playUnlockBoom() {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          const now = c.currentTime;
+
+          // Sub-bass boom
+          const sub = c.createOscillator();
+          const subG = c.createGain();
+          sub.type = 'sine';
+          sub.frequency.setValueAtTime(120, now);
+          sub.frequency.exponentialRampToValueAtTime(34, now + 0.55);
+          subG.gain.setValueAtTime(0.28, now);
+          subG.gain.exponentialRampToValueAtTime(0.001, now + 0.65);
+          sub.connect(subG);
+          subG.connect(c.destination);
+          sub.start(now);
+          sub.stop(now + 0.7);
+
+          // Wind-chime arpeggio
+          [523.25, 659.25, 783.99, 1046.5, 1318.51, 1567.98].forEach((f, i) => {
+            const o = c.createOscillator();
+            const g = c.createGain();
+            o.type = 'sine';
+            o.frequency.setValueAtTime(f, now + 0.08 + i * 0.075);
+            g.gain.setValueAtTime(0.001, now + 0.08 + i * 0.075);
+            g.gain.exponentialRampToValueAtTime(0.1, now + 0.11 + i * 0.075);
+            g.gain.exponentialRampToValueAtTime(0.0001, now + 1.15 + i * 0.075);
+            o.connect(g);
+            g.connect(c.destination);
+            o.start(now + 0.08 + i * 0.075);
+            o.stop(now + 1.2 + i * 0.075);
+          });
+        },
+
+        // Soft metallic foil shimmer while scratching
+        playScratchSparkle() {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          const now = c.currentTime;
+          const src = c.createBufferSource();
+          src.buffer = noiseBuf(c, 0.06);
+          const filt = c.createBiquadFilter();
+          filt.type = 'highpass';
+          filt.frequency.setValueAtTime(3400 + Math.random() * 1600, now);
+          const g = c.createGain();
+          g.gain.setValueAtTime(0.04, now);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.055);
+          src.connect(filt);
+          filt.connect(g);
+          g.connect(c.destination);
+          src.start(now);
+        },
+
+        // Pentatonic celesta/harp note for Star Constellation
+        playStarNote(index) {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          const now = c.currentTime;
+          const freq = PENTATONIC[index % PENTATONIC.length];
+          const o = c.createOscillator();
+          const g = c.createGain();
+          o.type = 'sine';
+          o.frequency.setValueAtTime(freq, now);
+          g.gain.setValueAtTime(0.001, now);
+          g.gain.exponentialRampToValueAtTime(0.075, now + 0.015);
+          g.gain.exponentialRampToValueAtTime(0.0001, now + 0.85);
+          o.connect(g);
+          g.connect(c.destination);
+          o.start(now);
+          o.stop(now + 0.9);
+        },
+
+        // Breath whoosh for blowing candles
+        playWindWhoosh() {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          const now = c.currentTime;
+          const src = c.createBufferSource();
+          src.buffer = noiseBuf(c, 0.3);
+          const filt = c.createBiquadFilter();
+          filt.type = 'lowpass';
+          filt.frequency.setValueAtTime(1200, now);
+          filt.frequency.exponentialRampToValueAtTime(260, now + 0.28);
+          const g = c.createGain();
+          g.gain.setValueAtTime(0.001, now);
+          g.gain.linearRampToValueAtTime(0.14, now + 0.05);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.29);
+          src.connect(filt);
+          filt.connect(g);
+          g.connect(c.destination);
+          src.start(now);
+        },
+
+        // Warm pop per candle
+        playCandlePop() {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          const now = c.currentTime;
+          const o = c.createOscillator();
+          const g = c.createGain();
+          o.type = 'sine';
+          o.frequency.setValueAtTime(420, now);
+          o.frequency.exponentialRampToValueAtTime(110, now + 0.06);
+          g.gain.setValueAtTime(0.12, now);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
+          o.connect(g);
+          g.connect(c.destination);
+          o.start(now);
+          o.stop(now + 0.08);
+        },
+
+        // Lush major-9th celebration chord
+        playCelebrationChord() {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          const now = c.currentTime;
+          [261.63, 329.63, 392.0, 493.88, 587.33, 1046.5].forEach((f, i) => {
+            const o = c.createOscillator();
+            const g = c.createGain();
+            o.type = i % 2 === 0 ? 'triangle' : 'sine';
+            o.frequency.setValueAtTime(f, now + i * 0.05);
+            g.gain.setValueAtTime(0.001, now + i * 0.05);
+            g.gain.exponentialRampToValueAtTime(0.085, now + i * 0.05 + 0.04);
+            g.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.05 + 1.6);
+            o.connect(g);
+            g.connect(c.destination);
+            o.start(now + i * 0.05);
+            o.stop(now + i * 0.05 + 1.65);
+          });
+        },
+
+        // Crisp wax seal snap + parchment unfold
+        playWaxCrack() {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          const now = c.currentTime;
+          const snap = c.createBufferSource();
+          snap.buffer = noiseBuf(c, 0.07);
+          const bp = c.createBiquadFilter();
+          bp.type = 'bandpass';
+          bp.frequency.setValueAtTime(2200, now);
+          const sg = c.createGain();
+          sg.gain.setValueAtTime(0.24, now);
+          sg.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+          snap.connect(bp);
+          bp.connect(sg);
+          sg.connect(c.destination);
+          snap.start(now);
+
+          // Soft parchment shimmer
+          this.playStarNote(4);
+        },
+
+        // Magical warm rising pad + bell for Sky Lantern
+        playLanternLift() {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          const now = c.currentTime;
+          [392.0, 587.33, 783.99, 1174.66].forEach((f, i) => {
+            const o = c.createOscillator();
+            const g = c.createGain();
+            o.type = 'sine';
+            o.frequency.setValueAtTime(f, now + i * 0.11);
+            g.gain.setValueAtTime(0.001, now + i * 0.11);
+            g.gain.exponentialRampToValueAtTime(0.08, now + i * 0.11 + 0.05);
+            g.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.11 + 1.4);
+            o.connect(g);
+            g.connect(c.destination);
+            o.start(now + i * 0.11);
+            o.stop(now + i * 0.11 + 1.45);
+          });
+        },
+
+        // Authentic firework burst + high-frequency crackle
+        playFirework() {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          const now = c.currentTime;
+          const o = c.createOscillator();
+          const g = c.createGain();
+          o.type = 'sine';
+          o.frequency.setValueAtTime(110, now);
+          o.frequency.exponentialRampToValueAtTime(34, now + 0.24);
+          g.gain.setValueAtTime(0.18, now);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.26);
+          o.connect(g);
+          g.connect(c.destination);
+          o.start(now);
+          o.stop(now + 0.28);
+
+          const crk = c.createBufferSource();
+          crk.buffer = noiseBuf(c, 0.28);
+          const hp = c.createBiquadFilter();
+          hp.type = 'highpass';
+          hp.frequency.setValueAtTime(2900, now);
+          const cg = c.createGain();
+          cg.gain.setValueAtTime(0.065, now + 0.02);
+          cg.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+          crk.connect(hp);
+          hp.connect(cg);
+          cg.connect(c.destination);
+          crk.start(now + 0.02);
+        },
+
+        playBalloonPop() {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          const now = c.currentTime;
+          const o = c.createOscillator();
+          const g = c.createGain();
+          o.type = 'sine';
+          o.frequency.setValueAtTime(360, now);
+          o.frequency.exponentialRampToValueAtTime(55, now + 0.07);
+          g.gain.setValueAtTime(0.22, now);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.075);
+          o.connect(g);
+          g.connect(c.destination);
+          o.start(now);
+          o.stop(now + 0.08);
+        },
+
+        playSoftClick() {
+          if (!enabled) return;
+          const c = ac();
+          if (!c) return;
+          const now = c.currentTime;
+          const o = c.createOscillator();
+          const g = c.createGain();
+          o.type = 'triangle';
+          o.frequency.setValueAtTime(320, now);
+          o.frequency.exponentialRampToValueAtTime(540, now + 0.06);
+          g.gain.setValueAtTime(0.07, now);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
+          o.connect(g);
+          g.connect(c.destination);
+          o.start(now);
+          o.stop(now + 0.08);
+        }
+      };
+    })();
+
+    // ============================================================
+    // 2. HIDDEN YOUTUBE AUDIO PLAYER (BNn7SnZ_ITE)
+    // ============================================================
+    let ytPlayer = null;
+    let isYTReady = false;
+    let isMusicPlaying = false;
+    let queuedPlay = false;
+
+    (function loadYT() {
+      const s = document.createElement('script');
+      s.src = 'https://www.youtube.com/iframe_api';
+      document.head.appendChild(s);
+    })();
+
+    window.onYouTubeIframeAPIReady = function () {
+      try {
+        ytPlayer = new YT.Player('yt-player', {
+          height: '1',
+          width: '1',
+          videoId: CUSTOMIZE.youtubeVideoId,
+          playerVars: {
+            autoplay: 0,
+            controls: 0,
+            disablekb: 1,
+            fs: 0,
+            iv_load_policy: 3,
+            modestbranding: 1,
+            rel: 0,
+            playsinline: 1,
+            loop: 1,
+            playlist: CUSTOMIZE.youtubeVideoId
+          },
+          events: {
+            onReady: () => {
+              isYTReady = true;
+              if (queuedPlay) startBackgroundMusic();
+            },
+            onStateChange: (e) => {
+              if (e.data === YT.PlayerState.PLAYING) setMusicUI(true);
+              else if (e.data === YT.PlayerState.PAUSED) setMusicUI(false);
+              else if (e.data === YT.PlayerState.ENDED) {
+                try { ytPlayer.seekTo(0); ytPlayer.playVideo(); } catch (err) {}
+              }
+            }
+          }
+        });
+      } catch (e) {}
+    };
+
+    function startBackgroundMusic() {
+      queuedPlay = true;
+      if (ytPlayer && isYTReady) {
+        try {
+          ytPlayer.unMute();
+          ytPlayer.setVolume(82);
+          ytPlayer.playVideo();
+          setMusicUI(true);
+        } catch (e) {}
+      }
+    }
+
+    function setMusicUI(playing) {
+      isMusicPlaying = playing;
+      const eq = document.getElementById('eq-bars');
+      const icon = document.getElementById('music-icon');
+      eq.classList.toggle('eq-playing', playing);
+      icon.textContent = playing ? '⏸' : '▶';
+    }
+
+    document.getElementById('music-toggle-btn').addEventListener('click', () => {
+      if (!ytPlayer || !isYTReady) return;
+      try {
+        if (isMusicPlaying) { ytPlayer.pauseVideo(); setMusicUI(false); }
+        else { ytPlayer.unMute(); ytPlayer.playVideo(); setMusicUI(true); }
+      } catch (e) {}
+    });
+
+    document.getElementById('sfx-toggle-btn').addEventListener('click', () => {
+      const next = !SoundFX.isEnabled();
+      SoundFX.setEnabled(next);
+      document.getElementById('sfx-icon').textContent = next ? '🔊' : '🔇';
+      if (next) SoundFX.playSoftClick();
+    });
+
+    // ============================================================
+    // 3. FULL-SCREEN AMBIENT STARDUST, SHOOTING STARS & FIREWORKS
+    // ============================================================
+    const ambientCanvas = document.getElementById('ambient-canvas');
+    const actx = ambientCanvas.getContext('2d');
+    let stardust = [];
+    let fxParticles = [];
+    let shockwaves = [];
+
+    function resizeAmbient() {
+      ambientCanvas.width = window.innerWidth;
+      ambientCanvas.height = window.innerHeight;
+      if (stardust.length === 0) {
+        for (let i = 0; i < 45; i++) {
+          stardust.push({
+            x: Math.random() * ambientCanvas.width,
+            y: Math.random() * ambientCanvas.height,
+            r: Math.random() * 1.6 + 0.4,
+            vy: -(Math.random() * 0.25 + 0.08),
+            alpha: Math.random() * 0.5 + 0.15
+          });
+        }
+      }
+    }
+    window.addEventListener('resize', resizeAmbient);
+    resizeAmbient();
+
+    const FX_PALETTE = ['#f5d07b', '#fef0c7', '#e11d48', '#fda4af', '#ffffff'];
+
+    function spawnBurst(x, y, count = 36, speed = 1) {
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.4;
+        const vel = (Math.random() * 4.4 + 1.4) * speed;
+        fxParticles.push({
+          x, y,
+          vx: Math.cos(angle) * vel,
+          vy: Math.sin(angle) * vel,
+          size: Math.random() * 2.5 + 1.1,
+          color: FX_PALETTE[Math.floor(Math.random() * FX_PALETTE.length)],
+          alpha: 1,
+          decay: Math.random() * 0.016 + 0.012,
+          gravity: 0.05
+        });
+      }
+    }
+
+    function spawnShockwave(x, y) {
+      shockwaves.push({ x, y, r: 10, maxR: Math.max(window.innerWidth, window.innerHeight) * 0.85, alpha: 0.85 });
+    }
+
+    function launchFireworks(count = 5, withSound = true) {
+      for (let i = 0; i < count; i++) {
+        setTimeout(() => {
+          const rx = window.innerWidth * (0.18 + Math.random() * 0.64);
+          const ry = window.innerHeight * (0.14 + Math.random() * 0.42);
+          spawnBurst(rx, ry, 50, 1.18);
+          if (withSound) SoundFX.playFirework();
+        }, i * 340);
+      }
+    }
+
+    function loopAmbient() {
+      actx.clearRect(0, 0, ambientCanvas.width, ambientCanvas.height);
+
+      // Drifting golden stardust
+      for (const s of stardust) {
+        s.y += s.vy;
+        if (s.y < -5) { s.y = ambientCanvas.height + 5; s.x = Math.random() * ambientCanvas.width; }
+        actx.fillStyle = `rgba(245, 208, 123, ${s.alpha})`;
+        actx.beginPath();
+        actx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        actx.fill();
+      }
+
+      // Shockwaves
+      for (let i = shockwaves.length - 1; i >= 0; i--) {
+        const sw = shockwaves[i];
+        sw.r += 22;
+        sw.alpha -= 0.025;
+        if (sw.alpha <= 0) { shockwaves.splice(i, 1); continue; }
+        actx.strokeStyle = `rgba(245, 208, 123, ${sw.alpha})`;
+        actx.lineWidth = 3;
+        actx.beginPath();
+        actx.arc(sw.x, sw.y, sw.r, 0, Math.PI * 2);
+        actx.stroke();
+      }
+
+      // Fireworks & Sparkles
+      for (let i = fxParticles.length - 1; i >= 0; i--) {
+        const p = fxParticles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += p.gravity;
+        p.vx *= 0.985;
+        p.alpha -= p.decay;
+        if (p.alpha <= 0) { fxParticles.splice(i, 1); continue; }
+        actx.save();
+        actx.globalAlpha = p.alpha;
+        actx.fillStyle = p.color;
+        actx.beginPath();
+        actx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        actx.fill();
+        actx.restore();
+      }
+
+      requestAnimationFrame(loopAmbient);
+    }
+    loopAmbient();
+
+    document.getElementById('island-fw-btn').addEventListener('click', () => launchFireworks(5, true));
+    document.getElementById('finale-fw-btn').addEventListener('click', () => launchFireworks(8, true));
+
+    // ============================================================
+    // 4. SECTION 1: PRESS & HOLD HEARTBEAT UNLOCK PORTAL
+    // ============================================================
+    const holdSeal = document.getElementById('hold-seal');
+    const holdRing = document.getElementById('hold-ring-circle');
+    const holdStatus = document.getElementById('hold-status');
+    const RING_CIRC = 427.25;
+    let holdProgress = 0;
+    let holdRaf = null;
+    let isHolding = false;
+    let isUnlocked = false;
+
+    function completeUnlock() {
+      if (isUnlocked) return;
+      isUnlocked = true;
+      SoundFX.stopHoldSwell();
+      SoundFX.unlock();
+      SoundFX.playUnlockBoom();
+      startBackgroundMusic();
+      if (navigator.vibrate) navigator.vibrate([40, 40, 90]);
+
+      const rect = holdSeal.getBoundingClientRect();
+      spawnShockwave(rect.left + rect.width / 2, rect.top + rect.height / 2);
+      launchFireworks(4, false);
+
+      document.getElementById('unlock-portal').classList.add('unlocked');
+      document.getElementById('main-experience').classList.remove('opacity-0');
+      document.getElementById('dynamic-island').classList.remove('opacity-0', 'pointer-events-none');
+
+      startBalloons();
+      initConstellation();
+      initScratchFoil();
+    }
+
+    function updateHold() {
+      if (isUnlocked) return;
+      if (isHolding) {
+        holdProgress = Math.min(1, holdProgress + 0.018);
+        holdRing.style.strokeDashoffset = RING_CIRC * (1 - holdProgress);
+        holdStatus.textContent = `${Math.round(holdProgress * 100)}%`;
+        if (holdProgress >= 1) {
+          completeUnlock();
+          return;
+        }
+        holdRaf = requestAnimationFrame(updateHold);
+      } else if (holdProgress > 0) {
+        holdProgress = Math.max(0, holdProgress - 0.04);
+        holdRing.style.strokeDashoffset = RING_CIRC * (1 - holdProgress);
+        holdStatus.textContent = holdProgress > 0.05 ? `${Math.round(holdProgress * 100)}%` : 'Press & Hold';
+        holdRaf = requestAnimationFrame(updateHold);
+      }
+    }
+
+    function startHold(e) {
+      if (isUnlocked) return;
+      e.preventDefault();
+      isHolding = true;
+      holdSeal.classList.add('holding');
+      SoundFX.unlock();
+      SoundFX.startHoldSwell();
+      if (navigator.vibrate) navigator.vibrate(25);
+      cancelAnimationFrame(holdRaf);
+      holdRaf = requestAnimationFrame(updateHold);
+    }
+
+    function endHold() {
+      if (!isHolding || isUnlocked) return;
+      isHolding = false;
+      holdSeal.classList.remove('holding');
+      SoundFX.stopHoldSwell();
+    }
+
+    holdSeal.addEventListener('pointerdown', startHold);
+    window.addEventListener('pointerup', endHold);
+    window.addEventListener('pointercancel', endHold);
+    document.getElementById('quick-enter-btn').addEventListener('click', completeUnlock);
+
+    // ============================================================
+    // 5. SECTION 2: INTERACTIVE "HEERKA" MUSICAL STAR CONSTELLATION
+    // ============================================================
+    let constellationInitialized = false;
+    function initConstellation() {
+      if (constellationInitialized) return;
+      constellationInitialized = true;
+
+      const cCanvas = document.getElementById('constellation-canvas');
+      const cctx = cCanvas.getContext('2d');
+      let stars = [];
+      let pointer = { x: -999, y: -999, active: false };
+      let lastNoteTime = 0;
+
+      // Normalized stroke definitions for H-E-E-R-K-A
+      const LETTERS = [
+        // H
+        [[0,0],[0,1],[0,0.5],[0.6,0.5],[0.6,0],[0.6,1]],
+        // E
+        [[0.6,0],[0,0],[0,0.5],[0.45,0.5],[0,0.5],[0,1],[0.6,1]],
+        // E
+        [[0.6,0],[0,0],[0,0.5],[0.45,0.5],[0,0.5],[0,1],[0.6,1]],
+        // R
+        [[0,1],[0,0],[0.55,0],[0.55,0.45],[0,0.45],[0.6,1]],
+        // K
+        [[0,0],[0,1],[0,0.5],[0.6,0],[0,0.5],[0.6,1]],
+        // A
+        [[0,1],[0.3,0],[0.6,1],[0.15,0.62],[0.45,0.62]]
+      ];
+
+      function buildStars() {
+        const rect = cCanvas.parentElement.getBoundingClientRect();
+        cCanvas.width = rect.width;
+        cCanvas.height = rect.height;
+        stars = [];
+
+        const totalW = cCanvas.width * 0.84;
+        const startX = cCanvas.width * 0.08;
+        const letterW = totalW / LETTERS.length;
+        const charH = cCanvas.height * 0.46;
+        const startY = cCanvas.height * 0.25;
+
+        LETTERS.forEach((pts, lIdx) => {
+          pts.forEach((pt, pIdx) => {
+            const bx = startX + lIdx * letterW + pt[0] * (letterW * 0.85);
+            const by = startY + pt[1] * charH;
+            stars.push({
+              bx, by, x: bx, y: by,
+              letter: lIdx,
+              idx: pIdx,
+              glow: 0,
+              twinkle: Math.random() * Math.PI * 2
+            });
+          });
+        });
+      }
+
+      window.addEventListener('resize', buildStars);
+      buildStars();
+
+      function handleMove(clientX, clientY) {
+        const r = cCanvas.getBoundingClientRect();
+        pointer.x = clientX - r.left;
+        pointer.y = clientY - r.top;
+        pointer.active = true;
+      }
+
+      cCanvas.addEventListener('pointermove', (e) => handleMove(e.clientX, e.clientY));
+      cCanvas.addEventListener('pointerdown', (e) => handleMove(e.clientX, e.clientY));
+      cCanvas.addEventListener('pointerleave', () => { pointer.active = false; });
+
+      function drawConstellation() {
+        cctx.clearRect(0, 0, cCanvas.width, cCanvas.height);
+
+        // Draw connecting constellation lines per letter
+        cctx.lineWidth = 1.1;
+        for (let i = 1; i < stars.length; i++) {
+          const prev = stars[i - 1];
+          const curr = stars[i];
+          if (prev.letter === curr.letter) {
+            const alpha = 0.22 + Math.max(prev.glow, curr.glow) * 0.55;
+            cctx.strokeStyle = `rgba(245, 208, 123, ${alpha})`;
+            cctx.beginPath();
+            cctx.moveTo(prev.x, prev.y);
+            cctx.lineTo(curr.x, curr.y);
+            cctx.stroke();
+          }
+        }
+
+        // Update & draw stars
+        const now = performance.now();
+        stars.forEach((s, i) => {
+          s.twinkle += 0.04;
+          const dx = pointer.x - s.bx;
+          const dy = pointer.y - s.by;
+          const dist = Math.hypot(dx, dy);
+
+          if (pointer.active && dist < 52) {
+            s.x += (s.bx - dx * 0.16 - s.x) * 0.2;
+            s.y += (s.by - dy * 0.16 - s.y) * 0.2;
+            if (s.glow < 0.5 && now - lastNoteTime > 120) {
+              SoundFX.playStarNote(i);
+              lastNoteTime = now;
+            }
+            s.glow = 1;
+          } else {
+            s.x += (s.bx - s.x) * 0.12;
+            s.y += (s.by - s.y) * 0.12;
+            s.glow = Math.max(0, s.glow - 0.03);
+          }
+
+          const radius = 2.1 + Math.sin(s.twinkle) * 0.6 + s.glow * 2.4;
+          cctx.fillStyle = s.glow > 0.2 ? '#ffffff' : '#f5d07b';
+          cctx.shadowBlur = 8 + s.glow * 14;
+          cctx.shadowColor = '#f5d07b';
+          cctx.beginPath();
+          cctx.arc(s.x, s.y, radius, 0, Math.PI * 2);
+          cctx.fill();
+          cctx.shadowBlur = 0;
+        });
+
+        requestAnimationFrame(drawConstellation);
+      }
+      drawConstellation();
+    }
+
+    // Floating Poppable Balloons
+    const balloonLayer = document.getElementById('balloon-layer');
+    let balloonTimer = null;
+    const BALLOON_GRADS = [
+      'radial-gradient(circle at 30% 30%, rgba(254,240,199,0.85), rgba(212,175,55,0.72) 65%, rgba(133,100,20,0.6))',
+      'radial-gradient(circle at 30% 30%, rgba(253,164,175,0.85), rgba(225,29,72,0.72) 65%, rgba(139,10,40,0.6))'
+    ];
+
+    function spawnBalloon() {
+      if (balloonLayer.childElementCount >= 5) return;
+      const b = document.createElement('div');
+      b.className = 'balloon';
+      b.style.left = (Math.random() * 84 + 6) + 'vw';
+      b.style.background = BALLOON_GRADS[Math.floor(Math.random() * BALLOON_GRADS.length)];
+      b.style.animationDuration = (Math.random() * 5 + 10) + 's';
+      b.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const r = b.getBoundingClientRect();
+        spawnBurst(r.left + r.width / 2, r.top + r.height / 2, 24, 0.85);
+        SoundFX.playBalloonPop();
+        b.remove();
+      });
+      b.addEventListener('animationend', () => b.remove());
+      balloonLayer.appendChild(b);
+    }
+
+    function startBalloons() {
+      for (let i = 0; i < 3; i++) setTimeout(spawnBalloon, i * 950);
+      if (!balloonTimer) balloonTimer = setInterval(spawnBalloon, 3400);
+    }
+
+    // ============================================================
+    // 6. SECTION 3: GOLD-FOIL SCRATCH-TO-REVEAL HOLOGRAPHIC PORTRAIT
+    // ============================================================
+    const holoCard = document.getElementById('holo-card');
+    const photoImg = document.getElementById('heer-photo-img');
+    const photoFallback = document.getElementById('photo-fallback');
+    const photoUpload = document.getElementById('photo-upload-input');
+    const photoCaption = document.getElementById('photo-caption');
+    const scratchCanvas = document.getElementById('scratch-canvas');
+    const sctx = scratchCanvas.getContext('2d', { willReadFrequently: true });
+    const instantRevealBtn = document.getElementById('instant-reveal-btn');
+    const moodFilters = document.getElementById('mood-filters');
+
+    let isFoilRevealed = false;
+    let isScratching = false;
+    let captionIdx = 0;
+    let lastScratchSfx = 0;
+
+    // Fallback if heer.jpg isn't present yet
+    photoImg.addEventListener('error', () => {
+      photoImg.classList.add('hidden');
+      photoFallback.classList.remove('hidden');
+    });
+
+    photoUpload.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        photoImg.src = ev.target.result;
+        photoImg.classList.remove('hidden');
+        photoFallback.classList.add('hidden');
+        SoundFX.playStarNote(5);
+        showToast('Photo loaded into Royal Portrait ✨');
+      };
+      reader.readAsDataURL(file);
+    });
+
+    function initScratchFoil() {
+      if (isFoilRevealed) return;
+      const rect = scratchCanvas.parentElement.getBoundingClientRect();
+      scratchCanvas.width = rect.width;
+      scratchCanvas.height = rect.height;
+
+      // Paint shimmering liquid-gold foil
+      const grad = sctx.createLinearGradient(0, 0, scratchCanvas.width, scratchCanvas.height);
+      grad.addColorStop(0, '#c59b27');
+      grad.addColorStop(0.35, '#fef0c7');
+      grad.addColorStop(0.65, '#d4af37');
+      grad.addColorStop(1, '#9c7318');
+      sctx.globalCompositeOperation = 'source-over';
+      sctx.fillStyle = grad;
+      sctx.fillRect(0, 0, scratchCanvas.width, scratchCanvas.height);
+
+      // Subtle foil shimmer text
+      sctx.fillStyle = 'rgba(28, 12, 16, 0.72)';
+      sctx.font = '600 15px Cinzel, serif';
+      sctx.textAlign = 'center';
+      sctx.fillText('RUB GENTLY TO REVEAL', scratchCanvas.width / 2, scratchCanvas.height / 2 - 8);
+      sctx.font = 'italic 16px "Cormorant Garamond", serif';
+      sctx.fillText('The Birthday Queen ✨', scratchCanvas.width / 2, scratchCanvas.height / 2 + 18);
+    }
+
+    function revealPortrait() {
+      if (isFoilRevealed) return;
+      isFoilRevealed = true;
+      scratchCanvas.classList.add('dissolved');
+      holoCard.classList.add('revealed');
+      instantRevealBtn.classList.add('hidden');
+      moodFilters.classList.remove('hidden');
+      photoCaption.textContent = CUSTOMIZE.photoCaptions[0];
+
+      const r = holoCard.getBoundingClientRect();
+      spawnBurst(r.left + r.width / 2, r.top + r.height / 2, 42, 1.05);
+      SoundFX.playCelebrationChord();
+    }
+
+    function scratchAt(clientX, clientY) {
+      if (isFoilRevealed) return;
+      const rect = scratchCanvas.getBoundingClientRect();
+      const x = clientX - rect.left;
+      const y = clientY - rect.top;
+
+      sctx.globalCompositeOperation = 'destination-out';
+      sctx.beginPath();
+      sctx.arc(x, y, 26, 0, Math.PI * 2);
+      sctx.fill();
+
+      const now = performance.now();
+      if (now - lastScratchSfx > 75) {
+        SoundFX.playScratchSparkle();
+        spawnBurst(clientX, clientY, 4, 0.45);
+        lastScratchSfx = now;
+      }
+    }
+
+    function checkScratchPercent() {
+      if (isFoilRevealed) return;
+      try {
+        const data = sctx.getImageData(0, 0, scratchCanvas.width, scratchCanvas.height).data;
+        let cleared = 0;
+        const total = data.length / 64;
+        for (let i = 3; i < data.length; i += 64) {
+          if (data[i] < 128) cleared++;
+        }
+        if (cleared / total > 0.42) revealPortrait();
+      } catch (e) {}
+    }
+
+    scratchCanvas.addEventListener('pointerdown', (e) => {
+      isScratching = true;
+      scratchAt(e.clientX, e.clientY);
+    });
+    scratchCanvas.addEventListener('pointermove', (e) => {
+      if (isScratching) scratchAt(e.clientX, e.clientY);
+    });
+    window.addEventListener('pointerup', () => {
+      if (isScratching) {
+        isScratching = false;
+        checkScratchPercent();
+      }
+    });
+    instantRevealBtn.addEventListener('click', revealPortrait);
+
+    // 3D Holographic Tilt after reveal
+    function tiltHolo(clientX, clientY) {
+      if (!isFoilRevealed) return;
+      const r = holoCard.getBoundingClientRect();
+      const px = (clientX - r.left) / r.width;
+      const py = (clientY - r.top) / r.height;
+      holoCard.style.transform = `rotateY(${(px - 0.5) * 18}deg) rotateX(${-(py - 0.5) * 18}deg) scale(1.02)`;
+      holoCard.style.setProperty('--mx', `${px * 100}%`);
+      holoCard.style.setProperty('--my', `${py * 100}%`);
+      holoCard.classList.add('tilting');
+    }
+
+    function resetHolo() {
+      holoCard.style.transform = 'rotateY(0deg) rotateX(0deg) scale(1)';
+      holoCard.classList.remove('tilting');
+    }
+
+    holoCard.addEventListener('mousemove', (e) => tiltHolo(e.clientX, e.clientY));
+    holoCard.addEventListener('mouseleave', resetHolo);
+
+    // Cycle captions on tap after reveal
+    holoCard.addEventListener('click', (e) => {
+      if (!isFoilRevealed || e.target.closest('label') || e.target.tagName === 'INPUT') return;
+      captionIdx = (captionIdx + 1) % CUSTOMIZE.photoCaptions.length;
+      photoCaption.style.opacity = '0';
+      SoundFX.playStarNote(captionIdx + 2);
+      setTimeout(() => {
+        photoCaption.textContent = CUSTOMIZE.photoCaptions[captionIdx];
+        photoCaption.style.opacity = '1';
+      }, 180);
+    });
+
+    // Mood Filter Buttons
+    document.querySelectorAll('.mood-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const mood = btn.dataset.mood;
+        photoImg.classList.remove('mood-royal', 'mood-crimson', 'mood-dreamy');
+        holoCard.classList.remove('frame-royal', 'frame-crimson', 'frame-dreamy');
+        photoImg.classList.add(`mood-${mood}`);
+        holoCard.classList.add(`frame-${mood}`);
+        SoundFX.playSoftClick();
+      });
+    });
+
+    // ============================================================
+    // 7. SECTION 4: REAL MICROPHONE "BLOW OUT THE CANDLES" CAKE
+    // ============================================================
+    const candles = Array.from(document.querySelectorAll('.candle'));
+    const micBtn = document.getElementById('mic-blow-btn');
+    const blowAllBtn = document.getElementById('blow-all-btn');
+    const relightBtn = document.getElementById('relight-btn');
+    const wishBanner = document.getElementById('wish-banner');
+    const cakeStatus = document.getElementById('cake-status');
+
+    let micStream = null;
+    let micAnalyser = null;
+    let micActive = false;
+    let lastMicBlow = 0;
+
+    function extinguishCandle(c) {
+      if (c.classList.contains('candle-out')) return;
+      c.classList.add('candle-out');
+      SoundFX.playCandlePop();
+      const r = c.getBoundingClientRect();
+      spawnBurst(r.left + r.width / 2, r.top, 12, 0.55);
+      checkCandlesComplete();
+    }
+
+    function checkCandlesComplete() {
+      if (candles.every(c => c.classList.contains('candle-out'))) {
+        wishBanner.classList.remove('hidden');
+        relightBtn.classList.remove('hidden');
+        blowAllBtn.classList.add('hidden');
+        micBtn.classList.add('hidden');
+        cakeStatus.textContent = 'All candles blown out — celebrating your wish ✨';
+        stopMic();
+        SoundFX.playCelebrationChord();
+        launchFireworks(6, true);
+      }
+    }
+
+    candles.forEach(c => {
+      c.addEventListener('click', () => {
+        SoundFX.playWindWhoosh();
+        extinguishCandle(c);
+      });
+    });
+
+    blowAllBtn.addEventListener('click', () => {
+      SoundFX.playWindWhoosh();
+      candles.forEach((c, i) => setTimeout(() => extinguishCandle(c), i * 130));
+    });
+
+    relightBtn.addEventListener('click', () => {
+      candles.forEach(c => c.classList.remove('candle-out'));
+      wishBanner.classList.add('hidden');
+      relightBtn.classList.add('hidden');
+      blowAllBtn.classList.remove('hidden');
+      micBtn.classList.remove('hidden');
+      cakeStatus.textContent = 'Enable your microphone and blow air into your device—or tap the flames!';
+      SoundFX.playStarNote(4);
+    });
+
+    function stopMic() {
+      micActive = false;
+      if (micStream) {
+        micStream.getTracks().forEach(t => t.stop());
+        micStream = null;
+      }
+      document.documentElement.style.setProperty('--wind-skew', '0deg');
+      document.documentElement.style.setProperty('--wind-scale', '1');
+    }
+
+    micBtn.addEventListener('click', async () => {
+      if (micActive) { stopMic(); micBtn.textContent = '🎤 Enable Mic & Blow Candles'; return; }
+      try {
+        micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const source = audioCtx.createMediaStreamSource(micStream);
+        micAnalyser = audioCtx.createAnalyser();
+        micAnalyser.fftSize = 256;
+        source.connect(micAnalyser);
+
+        micActive = true;
+        micBtn.textContent = '🎤 Listening... Blow Now! 💨';
+        cakeStatus.textContent = 'Blow gently into your microphone to extinguish the flames!';
+        showToast('Microphone active — blow into your phone/laptop! 💨');
+
+        const dataArray = new Uint8Array(micAnalyser.frequencyBinCount);
+        function listenLoop() {
+          if (!micActive) return;
+          micAnalyser.getByteFrequencyData(dataArray);
+          let sum = 0;
+          for (let i = 0; i < dataArray.length; i++) sum += dataArray[i];
+          const avg = sum / dataArray.length;
+
+          // Bend flames with wind intensity
+          const skew = Math.min(35, avg * 0.55);
+          const scale = Math.max(0.55, 1 - avg / 180);
+          document.documentElement.style.setProperty('--wind-skew', `${skew}deg`);
+          document.documentElement.style.setProperty('--wind-scale', `${scale}`);
+
+          // Blow threshold
+          const now = performance.now();
+          if (avg > 42 && now - lastMicBlow > 260) {
+            const lit = candles.find(c => !c.classList.contains('candle-out'));
+            if (lit) {
+              extinguishCandle(lit);
+              lastMicBlow = now;
+            }
+          }
+          requestAnimationFrame(listenLoop);
+        }
+        listenLoop();
+      } catch (err) {
+        showToast('Mic unavailable — tap or click "Blow All Candles 💨" instead!');
+      }
+    });
+
+    // ============================================================
+    // 8. SECTION 5: INTERACTIVE "RELEASE A SKY LANTERN" WISH RITUAL
+    // ============================================================
+    const lanternSky = document.getElementById('lantern-sky');
+    const lanternInput = document.getElementById('lantern-wish-input');
+    const releaseBtn = document.getElementById('release-lantern-btn');
+    let lastReleasedWish = '';
+
+    releaseBtn.addEventListener('click', () => {
+      const wish = lanternInput.value.trim() || 'Wishing for endless joy & peace ✨';
+      lastReleasedWish = wish;
+      lanternInput.value = '';
+
+      SoundFX.playLanternLift();
+      showToast('Your wish lantern is rising to the stars 🏮✨');
+
+      const el = document.createElement('div');
+      el.className = 'released-lantern';
+      el.tabIndex = 0;
+      el.style.left = `${22 + Math.random() * 56}%`;
+      el.style.setProperty('--target-y', `${-(150 + Math.random() * 65)}px`);
+      el.style.setProperty('--target-x', `${(Math.random() - 0.5) * 90}px`);
+
+      el.innerHTML = `
+        <div class="lantern-tooltip dynamic-island px-3 py-1 rounded-full text-[11px] text-amber-100 mb-1 whitespace-nowrap max-w-[200px] truncate">
+          ${wish.replace(/</g, '&lt;')}
+        </div>
+        <svg class="w-12 h-16 drop-shadow-[0_0_18px_rgba(245,208,123,0.8)]" viewBox="0 0 64 80" fill="none">
+          <path d="M16 14C16 7 48 7 48 14L54 54C54 62 44 68 32 68C20 68 10 62 10 54L16 14Z" fill="url(#lanternGlow)" stroke="#fef0c7" stroke-width="1.5" />
+          <circle cx="32" cy="63" r="4" fill="#ffffff" />
+        </svg>
+      `;
+
+      lanternSky.appendChild(el);
+    });
+
+    // ============================================================
+    // 9. SECTION 6: WAX-SEALED ROYAL ENVELOPE & 3D FLIP CARDS
+    // ============================================================
+    const royalEnvelope = document.getElementById('royal-envelope');
+    const envelopeHeading = document.getElementById('envelope-heading');
+    const envelopeSub = document.getElementById('envelope-sub');
+
+    function toggleEnvelope() {
+      const isOpen = royalEnvelope.classList.toggle('envelope-open');
+      royalEnvelope.setAttribute('aria-expanded', isOpen);
+      SoundFX.playWaxCrack();
+      envelopeHeading.textContent = isOpen ? 'A Royal Note For Heerka ✨' : 'Tap Wax Seal To Open Letter';
+      envelopeSub.textContent = isOpen ? 'Tap again to fold' : 'Addressed to Dearest Heer (Heerka)';
+    }
+
+    royalEnvelope.addEventListener('click', toggleEnvelope);
+    royalEnvelope.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleEnvelope(); }
+    });
+
+    document.querySelectorAll('.flip-card').forEach(card => {
+      const flip = () => {
+        card.classList.toggle('flipped');
+        SoundFX.playSoftClick();
+      };
+      card.addEventListener('click', flip);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); }
+      });
+    });
+
+    // ============================================================
+    // 10. SECTION 7: DOWNLOADABLE HIGH-RES BIRTHDAY KEEPSAKE POSTER
+    // ============================================================
+    document.getElementById('download-keepsake-btn').addEventListener('click', () => {
+      SoundFX.playStarNote(6);
+      const off = document.createElement('canvas');
+      off.width = 1080;
+      off.height = 1350;
+      const g = off.getContext('2d');
+
+      // Midnight Velvet Background
+      const bg = g.createLinearGradient(0, 0, 1080, 1350);
+      bg.addColorStop(0, '#070406');
+      bg.addColorStop(0.5, '#1a060f');
+      bg.addColorStop(1, '#070406');
+      g.fillStyle = bg;
+      g.fillRect(0, 0, 1080, 1350);
+
+      // Luxury Double Gold Frame
+      g.strokeStyle = '#f5d07b';
+      g.lineWidth = 4;
+      g.strokeRect(48, 48, 984, 1254);
+      g.strokeStyle = 'rgba(245, 208, 123, 0.35)';
+      g.lineWidth = 2;
+      g.strokeRect(66, 66, 948, 1218);
+
+      // Header Text
+      g.fillStyle = '#f5d07b';
+      g.font = '600 28px Cinzel, serif';
+      g.textAlign = 'center';
+      g.fillText('ROYAL BIRTHDAY KEEPSAKE', 540, 145);
+
+      g.fillStyle = '#fef0c7';
+      g.font = 'bold 62px Cinzel, serif';
+      g.fillText('HAPPY BIRTHDAY', 540, 230);
+
+      g.fillStyle = '#f5d07b';
+      g.font = 'bold 54px Cinzel, serif';
+      g.fillText(CUSTOMIZE.fullDisplayName, 540, 305);
+
+      // Draw Portrait or Regal Monogram
+      const boxX = 240, boxY = 365, boxW = 600, boxH = 680;
+      g.save();
+      g.beginPath();
+      g.roundRect(boxX, boxY, boxW, boxH, 28);
+      g.clip();
+
+      let drewImg = false;
+      if (!photoImg.classList.contains('hidden') && photoImg.complete && photoImg.naturalWidth > 0) {
+        try {
+          // Smart crop top-center to exclude any bottom-right icon
+          const scale = Math.max(boxW / photoImg.naturalWidth, boxH / photoImg.naturalHeight) * 1.15;
+          const dw = photoImg.naturalWidth * scale;
+          const dh = photoImg.naturalHeight * scale;
+          const dx = boxX + (boxW - dw) / 2;
+          const dy = boxY + (boxH - dh) * 0.15;
+          g.drawImage(photoImg, dx, dy, dw, dh);
+          drewImg = true;
+        } catch (e) {}
+      }
+
+      if (!drewImg) {
+        g.fillStyle = '#2a0614';
+        g.fillRect(boxX, boxY, boxW, boxH);
+        g.fillStyle = '#f5d07b';
+        g.font = 'bold 180px Cinzel, serif';
+        g.fillText('H', 540, 760);
+      }
+      g.restore();
+
+      // Portrait Gold Border
+      g.strokeStyle = '#f5d07b';
+      g.lineWidth = 4;
+      g.beginPath();
+      g.roundRect(boxX, boxY, boxW, boxH, 28);
+      g.stroke();
+
+      // Released Wish or Default Quote
+      const footerLine = lastReleasedWish ? `“${lastReleasedWish}”` : '“Keep shining in your own unforgettable way ✨”';
+      g.fillStyle = '#fef0c7';
+      g.font = 'italic 36px "Cormorant Garamond", serif';
+      g.fillText(footerLine, 540, 1145);
+
+      g.fillStyle = 'rgba(245, 208, 123, 0.75)';
+      g.font = '500 22px "Plus Jakarta Sans", sans-serif';
+      g.fillText('✨ HEERKA’S ROYAL EDITION ✨', 540, 1225);
+
+      // Trigger PNG Download
+      try {
+        const link = document.createElement('a');
+        link.download = 'Happy-Birthday-Heer-Heerka.png';
+        link.href = off.toDataURL('image/png');
+        link.click();
+        showToast('Birthday Keepsake Poster downloaded! 📸✨');
+      } catch (e) {
+        showToast('Poster ready! (Upload photo via preview button to include it)');
+      }
+    });
+  </script>
+</body>
+</html>
